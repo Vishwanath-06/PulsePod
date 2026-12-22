@@ -34,7 +34,7 @@
 1. **Track A — Beat-Level Arrhythmia Classification (MIT-BIH, AAMI EC57 4-Class: `N, S, V, F`):** Evaluated under the strict **de Chazal inter-patient protocol** (`DS1 → DS2`, 49,684 unseen test beats), combining beat morphology with 8 patient-invariant causal RR-interval features.
 2. **Track B — 10-Second Multi-Label Clinical & Wearable Screening (PTB-XL, 5 Superclasses: `NORM, MI, STTC, CD, HYP`):** Evaluated on the official patient-stratified split (**Folds 1–8** Train / **Fold 9** Validation & threshold tuning / **Fold 10** Test, 2,163 records) across both **12-lead clinical** and **single-lead (`Lead II`) wearable** modes.
 
-![PulsePod Dashboard Demo](assets/dashboard.gif)
+https://github.com/user-attachments/assets/da214702-b78e-43e2-b7db-f1cf8034b1e3
 
 ### Headline Highlights (v3.0)
 * **SOTA-Tier 100 Hz PTB-XL 12-Lead Screening:** `Inception1D` (`507k` params, `2.02 MB`) with `GlobalMV` voltage preservation and 7-crop TTA reaches **`0.9315` Fold 10 Macro-AUROC** (`0.7609` Macro-F1); the Fold-9-tuned `Inception1D + CNN-LSTM + MultiScaleSNN` ensemble reaches **`0.9336` Macro-AUROC** (`0.8407` AUPRC, `0.7654` Macro-F1, `0.9072` `HYP`).

@@ -46,3 +46,5 @@ logs/
 demo_data/
 __pycache__/
 .ipynb_checkpoints/
+
+*.mp4
