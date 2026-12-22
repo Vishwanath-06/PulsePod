@@ -1,0 +1,11 @@
+# Core App & Inference
+streamlit>=1.50.0
+torch>=2.6.0
+snntorch>=0.9.4
+numpy>=2.0.0
+pandas>=2.2.0
+scipy>=1.14.0
+
+# Optional: PhysioNet WFDB Record Loading & NeuroKit2 R-Peak Detection
+wfdb>=4.1.2
+neurokit2>=0.2.10

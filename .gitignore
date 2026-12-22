@@ -41,3 +41,8 @@ Desktop.ini
 logs/
 temp/
 wandb/
+logs/
+*.zip
+demo_data/
+__pycache__/
+.ipynb_checkpoints/

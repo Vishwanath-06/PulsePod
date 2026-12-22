@@ -1,0 +1,9 @@
+Track,Model,Role,Params,Size_KB,Primary_Metric,Metric_Val,CPU_p50_ms,CPU_p95_ms,RT_Budget_ms,RT_Headroom_x
+MIT-BIH,ECG_SNN,edge_low_power_primary,31610,144.8,NSV-F1=0.8024,0.8024,29.36,36.51,800.0,27.2
+MIT-BIH,ECG_CNNLSTM,high_accuracy_clinical_sequence,198916,799.3,NSV-F1=0.7754,0.7754,3.8,5.2,800.0,210.5
+PTB-XL (12lead),PTBXLResNet1D_12lead,clinical_12lead_ensemble_member,1008789,3991.1,AUROC=0.9060,0.906,3.97,4.77,10000.0,2518.9
+PTB-XL (12lead),PTBXL_CNNLSTM_12lead,clinical_12lead_primary,635102,2513.1,AUROC=0.9137,0.9137,8.4,9.39,10000.0,1190.5
+PTB-XL (12lead),PTBXL_SNN_12lead,clinical_12lead_edge_snn,132042,534.5,AUROC=0.9042,0.9042,25.06,33.89,10000.0,399.0
+PTB-XL (lead_II),PTBXLResNet1D_lead_II,wearable_leadII_ensemble_member,1003509,3970.6,AUROC=0.8412,0.8412,3.8,4.32,10000.0,2631.6
+PTB-XL (lead_II),PTBXL_CNNLSTM_lead_II,wearable_leadII_primary,629822,2492.5,AUROC=0.8496,0.8496,8.79,9.49,10000.0,1137.7
+PTB-XL (lead_II),PTBXL_SNN_lead_II,wearable_leadII_edge_snn,126762,514.0,AUROC=0.8404,0.8404,26.16,30.36,10000.0,382.3

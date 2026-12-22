@@ -1,0 +1,100 @@
+{
+  "track": "Track A \u2014 MIT-BIH AAMI 4-Class (N, S, V, F)",
+  "split_protocol": "Inter-patient de Chazal DS1 (18 train / 4 val) -> DS2 (22 test)",
+  "ensemble": {
+    "weights": {
+      "ECG_CNNLSTM": 0.95,
+      "ECG_SNN": 0.05
+    },
+    "ds2_metrics": {
+      "accuracy": 0.957,
+      "macro_f1": 0.5961,
+      "nsv_macro_f1": 0.7757,
+      "sel_score": 0.6679,
+      "weighted_f1": 0.9484,
+      "per_class": {
+        "N": {
+          "support": 44239,
+          "Se": 0.9939,
+          "Pp": 0.9659,
+          "Sp": 0.7146,
+          "F1": 0.9797
+        },
+        "S": {
+          "support": 1837,
+          "Se": 0.3054,
+          "Pp": 0.6655,
+          "Sp": 0.9941,
+          "F1": 0.4187
+        },
+        "V": {
+          "support": 3220,
+          "Se": 0.9332,
+          "Pp": 0.924,
+          "Sp": 0.9947,
+          "F1": 0.9286
+        },
+        "F": {
+          "support": 388,
+          "Se": 0.0335,
+          "Pp": 0.2031,
+          "Sp": 0.999,
+          "F1": 0.0575
+        }
+      },
+      "confusion_matrix": [
+        [
+          43971,
+          219,
+          24,
+          25
+        ],
+        [
+          1064,
+          561,
+          212,
+          0
+        ],
+        [
+          127,
+          62,
+          3005,
+          26
+        ],
+        [
+          363,
+          1,
+          11,
+          13
+        ]
+      ]
+    }
+  },
+  "files": [
+    {
+      "file": "mitbih_v2_benchmark_results.json",
+      "size_kb": 17.1,
+      "sha256_short": "dfcd9c19642e"
+    },
+    {
+      "file": "mitbih_v2_ds2_confusion_matrices.png",
+      "size_kb": 203.1,
+      "sha256_short": "b488c5635bc9"
+    },
+    {
+      "file": "mitbih_v2_ds2_summary.csv",
+      "size_kb": 0.5,
+      "sha256_short": "5721de80a9c6"
+    },
+    {
+      "file": "pulsepod_mitbih_cnnlstm_v2.pt",
+      "size_kb": 799.3,
+      "sha256_short": "34a8ecc0cb5e"
+    },
+    {
+      "file": "pulsepod_mitbih_snn_v2.pt",
+      "size_kb": 144.8,
+      "sha256_short": "0c48b65b45d4"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "version": "ptbxl_lead_ii_superclass5_v3_global_mv",
+  "lead_mode": "lead_II",
+  "preprocessing": {
+    "fs": 100,
+    "seq_len": 1000,
+    "lead_ii_index": 1,
+    "bandpass_hz": [
+      0.2,
+      45.0
+    ],
+    "filter_order": 4,
+    "norm_mode": "global_mv",
+    "channel_mean": [
+      -0.00011475796054583043
+    ],
+    "channel_std": [
+      0.1521538645029068
+    ]
+  },
+  "models": [
+    {
+      "tag": "L1_Inception1D_LeadII_GlobalMV_TTA",
+      "file": "L1_Inception1D_LeadII_GlobalMV_TTA_deploy.pt",
+      "size_kb": 1755.9,
+      "cpu_p50_ms": 23.82,
+      "fold10_auroc": 0.8592,
+      "fold10_f1": 0.6412,
+      "fold10_hyp_auroc": 0.8032,
+      "sha256_short": "9d64e11a3597"
+    },
+    {
+      "tag": "L2_CNNLSTM_LeadII_GlobalMV",
+      "file": "L2_CNNLSTM_LeadII_GlobalMV_deploy.pt",
+      "size_kb": 2492.5,
+      "cpu_p50_ms": 6.47,
+      "fold10_auroc": 0.8587,
+      "fold10_f1": 0.6416,
+      "fold10_hyp_auroc": 0.8029,
+      "sha256_short": "bbea0796b6b1"
+    },
+    {
+      "tag": "L3_MultiScaleSNN_LeadII_GlobalMV",
+      "file": "L3_MultiScaleSNN_LeadII_GlobalMV_deploy.pt",
+      "size_kb": 687.3,
+      "cpu_p50_ms": 27.82,
+      "fold10_auroc": 0.8504,
+      "fold10_f1": 0.6288,
+      "fold10_hyp_auroc": 0.7853,
+      "sha256_short": "775b2db75c72"
+    }
+  ],
+  "ensembles": {
+    "L1+L3_EdgePair": {
+      "weights": {
+        "L1": 0.95,
+        "L3": 0.05
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.8595,
+        "macro_auprc": 0.6881,
+        "macro_f1": 0.6397,
+        "subset_acc": 0.4683,
+        "thresholds": [
+          0.56,
+          0.32,
+          0.3,
+          0.26,
+          0.17
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.9068,
+            "AUPRC": 0.8652,
+            "F1": 0.8088,
+            "threshold": 0.56
+          },
+          "MI": {
+            "AUROC": 0.832,
+            "AUPRC": 0.6701,
+            "F1": 0.6068,
+            "threshold": 0.32
+          },
+          "STTC": {
+            "AUROC": 0.8826,
+            "AUPRC": 0.7076,
+            "F1": 0.6701,
+            "threshold": 0.3
+          },
+          "CD": {
+            "AUROC": 0.8729,
+            "AUPRC": 0.7764,
+            "F1": 0.695,
+            "threshold": 0.26
+          },
+          "HYP": {
+            "AUROC": 0.8033,
+            "AUPRC": 0.4214,
+            "F1": 0.418,
+            "threshold": 0.17
+          }
+        }
+      }
+    },
+    "L1+L2+L3_All3": {
+      "weights": {
+        "L1": 0.6,
+        "L2": 0.4,
+        "L3": 0.0
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.8619,
+        "macro_auprc": 0.69,
+        "macro_f1": 0.648,
+        "subset_acc": 0.4956,
+        "thresholds": [
+          0.44,
+          0.34,
+          0.28,
+          0.31,
+          0.17
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.908,
+            "AUPRC": 0.866,
+            "F1": 0.8202,
+            "threshold": 0.44
+          },
+          "MI": {
+            "AUROC": 0.8341,
+            "AUPRC": 0.6724,
+            "F1": 0.6133,
+            "threshold": 0.34
+          },
+          "STTC": {
+            "AUROC": 0.884,
+            "AUPRC": 0.7061,
+            "F1": 0.6718,
+            "threshold": 0.28
+          },
+          "CD": {
+            "AUROC": 0.876,
+            "AUPRC": 0.7807,
+            "F1": 0.7059,
+            "threshold": 0.31
+          },
+          "HYP": {
+            "AUROC": 0.8073,
+            "AUPRC": 0.4246,
+            "F1": 0.4288,
+            "threshold": 0.17
+          }
+        }
+      }
+    }
+  }
+}

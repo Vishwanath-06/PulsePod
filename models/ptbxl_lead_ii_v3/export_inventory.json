@@ -1,0 +1,37 @@
+[
+  {
+    "file": "L1_Inception1D_LeadII_GlobalMV_TTA_deploy.pt",
+    "size_kb": 1755.9,
+    "sha256": "9d64e11a3597035e8ce7b03350d1e63252836b7f88895c8e288ad8d0c8b4bcd4"
+  },
+  {
+    "file": "L2_CNNLSTM_LeadII_GlobalMV_deploy.pt",
+    "size_kb": 2492.5,
+    "sha256": "bbea0796b6b1422ab9662103e201a2135a8d19547df9c4d8b23eb02c685397b0"
+  },
+  {
+    "file": "L3_MultiScaleSNN_LeadII_GlobalMV_deploy.pt",
+    "size_kb": 687.3,
+    "sha256": "775b2db75c7296e68c8d6732fe63e7f79b2e585a01660258a624447ed0370af4"
+  },
+  {
+    "file": "deploy_manifest_lead_ii_v3.json",
+    "size_kb": 3.5,
+    "sha256": "920906f36e079a977a203151c3e73c044470597fa1925325f3026c06db6fbb91"
+  },
+  {
+    "file": "ptbxl_lead_ii_v3_comparison.png",
+    "size_kb": 231.2,
+    "sha256": "8e661cf3f1f4fa25a13e446d6470afcbebe0ddb88e01933140ce304684bf0ac9"
+  },
+  {
+    "file": "ptbxl_lead_ii_v3_results.json",
+    "size_kb": 14.9,
+    "sha256": "cb1a2eced0c34399ffb20ef15335e35fd7573e2c6b4be508d2145bef0803d3c6"
+  },
+  {
+    "file": "ptbxl_lead_ii_v3_summary.csv",
+    "size_kb": 1.0,
+    "sha256": "559ff2cd77e5a63f73c77188e1c66c7feaa656842e29a1cc26d4ef275500004e"
+  }
+]

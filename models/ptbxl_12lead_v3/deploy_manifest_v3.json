@@ -1,0 +1,161 @@
+{
+  "version": "ptbxl_superclass5_v3_global_mv",
+  "preprocessing": {
+    "fs": 100,
+    "seq_len": 1000,
+    "bandpass_hz": [
+      0.2,
+      45.0
+    ],
+    "filter_order": 4,
+    "norm_mode": "global_mv"
+  },
+  "models": [
+    {
+      "tag": "A3_Inception1D_GlobalMV_TTA",
+      "file": "A3_Inception1D_GlobalMV_TTA_deploy.pt",
+      "size_kb": 2023.7,
+      "cpu_p50_ms": 24.23,
+      "fold10_auroc": 0.9315,
+      "fold10_f1": 0.7609,
+      "fold10_hyp_auroc": 0.9033,
+      "sha256_short": "825068e369d4"
+    },
+    {
+      "tag": "A4_CNNLSTM_GlobalMV",
+      "file": "A4_CNNLSTM_GlobalMV_deploy.pt",
+      "size_kb": 2512.7,
+      "cpu_p50_ms": 6.16,
+      "fold10_auroc": 0.9235,
+      "fold10_f1": 0.7379,
+      "fold10_hyp_auroc": 0.903,
+      "sha256_short": "f2c21f298d69"
+    },
+    {
+      "tag": "A6_LeanSNN_GlobalMV",
+      "file": "A6_LeanSNN_GlobalMV_deploy.pt",
+      "size_kb": 534.6,
+      "cpu_p50_ms": 22.92,
+      "fold10_auroc": 0.9169,
+      "fold10_f1": 0.7263,
+      "fold10_hyp_auroc": 0.8923,
+      "sha256_short": "8da810cdddd1"
+    },
+    {
+      "tag": "A7_MultiScaleSNN_GlobalMV",
+      "file": "A7_MultiScaleSNN_GlobalMV_deploy.pt",
+      "size_kb": 723.5,
+      "cpu_p50_ms": 26.87,
+      "fold10_auroc": 0.9193,
+      "fold10_f1": 0.7382,
+      "fold10_hyp_auroc": 0.8963,
+      "sha256_short": "b1a81564f23b"
+    }
+  ],
+  "ensembles": {
+    "A3+A4": {
+      "weights": {
+        "A3": 0.7,
+        "A4": 0.3
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.9333,
+        "macro_auprc": 0.8403,
+        "macro_f1": 0.7624,
+        "subset_acc": 0.6311,
+        "thresholds": [
+          0.55,
+          0.31,
+          0.43,
+          0.34,
+          0.43
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.952,
+            "AUPRC": 0.9354,
+            "F1": 0.8683,
+            "threshold": 0.55
+          },
+          "MI": {
+            "AUROC": 0.9372,
+            "AUPRC": 0.8576,
+            "F1": 0.762,
+            "threshold": 0.31
+          },
+          "STTC": {
+            "AUROC": 0.9405,
+            "AUPRC": 0.8513,
+            "F1": 0.7732,
+            "threshold": 0.43
+          },
+          "CD": {
+            "AUROC": 0.9303,
+            "AUPRC": 0.8666,
+            "F1": 0.7754,
+            "threshold": 0.34
+          },
+          "HYP": {
+            "AUROC": 0.9064,
+            "AUPRC": 0.6904,
+            "F1": 0.6331,
+            "threshold": 0.43
+          }
+        }
+      }
+    },
+    "A3+A4+BestSNN": {
+      "best_snn": "A7_MultiScaleSNN_GlobalMV",
+      "weights": {
+        "A3": 0.65,
+        "A4": 0.262,
+        "A7_MultiScaleSNN_GlobalMV": 0.087
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.9336,
+        "macro_auprc": 0.8407,
+        "macro_f1": 0.7654,
+        "subset_acc": 0.638,
+        "thresholds": [
+          0.57,
+          0.37,
+          0.44,
+          0.3,
+          0.42
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.9524,
+            "AUPRC": 0.9359,
+            "F1": 0.8706,
+            "threshold": 0.57
+          },
+          "MI": {
+            "AUROC": 0.9374,
+            "AUPRC": 0.8586,
+            "F1": 0.7483,
+            "threshold": 0.37
+          },
+          "STTC": {
+            "AUROC": 0.9407,
+            "AUPRC": 0.8517,
+            "F1": 0.7828,
+            "threshold": 0.44
+          },
+          "CD": {
+            "AUROC": 0.9303,
+            "AUPRC": 0.8672,
+            "F1": 0.7906,
+            "threshold": 0.3
+          },
+          "HYP": {
+            "AUROC": 0.9072,
+            "AUPRC": 0.6903,
+            "F1": 0.6345,
+            "threshold": 0.42
+          }
+        }
+      }
+    }
+  }
+}
