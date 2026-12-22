@@ -9,7 +9,9 @@
 [![snnTorch](https://img.shields.io/badge/snnTorch-0.9.4%2B-0284C7)](https://snntorch.readthedocs.io/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.50%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![Release](https://img.shields.io/badge/Release-v3.0-059669)](https://github.com/Vishwanath-06/PulsePod/releases)
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F172A)](LICENSE)
+
 
 <p align="center">
   <a href="#overview">Overview</a> •
@@ -145,6 +147,15 @@ PulsePod v3 pairs a unified PyTorch inference backend (`src/inference_v3.py`) wi
 
 ## Architecture & Pipeline
 
+[![PulsePod Repository & Runtime Architecture](assets/architecture_diagram.png)](https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge)
+
+<p align="center">
+  <em>Click the diagram to open the interactive repository architecture map on <a href="https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge">GitDiagram</a>.</em>
+</p>
+
+<details>
+<summary>View Signal & Model Routing Flowchart (Mermaid)</summary>
+
 ```mermaid
 flowchart LR
     A["Raw ECG Input<br/>MIT-BIH 360 Hz / PTB-XL 100 Hz / CSV & NPY"] --> B{"Track Router<br/>src/inference_v3.py"}
@@ -161,6 +172,11 @@ flowchart LR
     C1 & C2 --> E["app.py — 60 FPS Live Canvas Monitor<br/>Spike Rasters • LSTM Norms • 7-Crop TTA Scan"]
     D1 & D2 & D3 --> E
 ```
+
+</details>
+
+
+
 
 ---
 
