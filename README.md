@@ -79,6 +79,16 @@ PulsePod v4 pairs `src/inference_v4.py` with a zero-flicker, 60 FPS HTML5 Canvas
 * **Zero-Lookahead Sample-by-Sample Execution:** Streams 100 Hz ECG samples through the online causal 4th-order IIR filter (`0.2–45 Hz`), `GlobalMV` scaler, and JIT-compiled `FastStreamingStep` kernel (`S2_UniS4D_Streaming` or `LS2_UniS4D_LeadII_Streaming`).
 * **Real-Time Trajectories & Parity Verification:** Animates the causal ECG reveal alongside live 5-superclass probability trajectories ($t = 0 \to 10\text{s}$), live predictive entropy decay, constant state RAM (`~129 KB`), measured JIT `µs/sample` latency, and a one-click **Verify FFT ↔ JIT Parity** check.
 
+### Live Dashboard Walkthrough
+
+**Part 1 — Core 60 FPS Monitor (MIT-BIH SNN/CNN-LSTM + PTB-XL v3 GlobalMV & 7-Crop TTA)**
+
+https://github.com/user-attachments/assets/da214702-b78e-43e2-b7db-f1cf8034b1e3
+
+**Part 2 — PulsePod v4 Upgrade (BiS4D, Spiking-S4D, Calibration, Entropy Triage & O(1) UniS4D JIT Streaming)**
+
+https://github.com/user-attachments/assets/abe443b3-7bbb-4b52-87d4-d8f9aadc35d4
+
 ---
 
 ## v4 Benchmarks & Statistical Validation
@@ -173,7 +183,7 @@ Predictive binary entropy $H$ cleanly separates well-calibrated automated cases 
 
 ## Architecture & Pipeline
 
-[![PulsePod Repository & Runtime Architecture](assets/architecture_diagram.jpg)](https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge)
+[![PulsePod Repository & Runtime Architecture](assets/architecture_diagram.png)](https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge)
 
 <p align="center">
   <em>Click the diagram to open the interactive repository architecture map on <a href="https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge">GitDiagram</a>.</em>
