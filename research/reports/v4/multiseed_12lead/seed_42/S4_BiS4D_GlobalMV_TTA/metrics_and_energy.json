@@ -1,0 +1,80 @@
+{
+  "seed": 42,
+  "tag": "S4_BiS4D_GlobalMV_TTA",
+  "arch": "PTBXL_S4D",
+  "params": 376709,
+  "best_epoch": 34,
+  "train_minutes": 0.0,
+  "source_ckpt": "/kaggle/input/datasets/vishwanath06/pulsepod-v3-v4-artifacts/pulsepod_ptbxl_12lead_ssm_v4_export/pulsepod_ptbxl_12lead_ssm_v4_export/S4_BiS4D_GlobalMV_TTA_deploy.pt",
+  "metrics": {
+    "fold9_macro_auroc": 0.9346,
+    "macro_auroc": 0.9324,
+    "macro_auprc": 0.8352,
+    "macro_f1": 0.7629,
+    "subset_acc": 0.6269,
+    "per_class": {
+      "NORM": {
+        "AUROC": 0.9541,
+        "AUPRC": 0.9393,
+        "F1": 0.8687,
+        "threshold": 0.42
+      },
+      "MI": {
+        "AUROC": 0.9408,
+        "AUPRC": 0.8697,
+        "F1": 0.7754,
+        "threshold": 0.29
+      },
+      "STTC": {
+        "AUROC": 0.9379,
+        "AUPRC": 0.8374,
+        "F1": 0.7804,
+        "threshold": 0.4
+      },
+      "CD": {
+        "AUROC": 0.9244,
+        "AUPRC": 0.8593,
+        "F1": 0.7727,
+        "threshold": 0.37
+      },
+      "HYP": {
+        "AUROC": 0.9047,
+        "AUPRC": 0.6702,
+        "F1": 0.6174,
+        "threshold": 0.4
+      }
+    },
+    "fold9_thresholds": [
+      0.42,
+      0.29,
+      0.4,
+      0.37,
+      0.4
+    ],
+    "fold9_temperatures": [
+      1.329,
+      1.297,
+      1.154,
+      1.283,
+      1.178
+    ],
+    "ece15_pre": 0.0324,
+    "ece15_post": 0.0244,
+    "adece15_pre": 0.0292,
+    "adece15_post": 0.0226,
+    "brier_pre": 0.0782,
+    "brier_post": 0.0775,
+    "nll_pre": 0.2634,
+    "nll_post": 0.2578,
+    "macro_sens90sp": 0.815,
+    "macro_sens95sp": 0.6997,
+    "mi_sens90sp": 0.8228,
+    "mi_sens95sp": 0.7052
+  },
+  "energy": {
+    "total_cons_mj": 3.7847,
+    "total_ev_mj": 3.7847,
+    "total_fft_mj": 2.0882,
+    "emp_firing_rates": {}
+  }
+}

@@ -1,0 +1,10 @@
+Matchup,Seed,Δ_Macro,NORM,MI,STTC,CD,HYP
+S3_SpikingS4D_GlobalMV_TTA vs A7_MultiScaleSNN_GlobalMV,42,0.0067,+0.003(p=0.072),+0.009(p=0.006),+0.007(p=0.001),+0.004(p=0.246),+0.010(p=0.028)
+S3_SpikingS4D_GlobalMV_TTA vs A7_MultiScaleSNN_GlobalMV,123,0.0098,+0.007(p=0.000),+0.015(p=0.000),+0.007(p=0.004),+0.009(p=0.014),+0.012(p=0.010)
+S3_SpikingS4D_GlobalMV_TTA vs A7_MultiScaleSNN_GlobalMV,777,0.0055,+0.002(p=0.288),+0.006(p=0.098),+0.005(p=0.034),+0.006(p=0.091),+0.009(p=0.063)
+S4_BiS4D_GlobalMV_TTA vs A3_Inception1D_GlobalMV_TTA,42,0.0009,+0.004(p=0.058),+0.006(p=0.037),-0.003(p=0.259),-0.004(p=0.265),+0.001(p=0.732)
+S4_BiS4D_GlobalMV_TTA vs A3_Inception1D_GlobalMV_TTA,123,0.0037,+0.009(p=0.000),+0.008(p=0.009),+0.003(p=0.261),+0.002(p=0.478),-0.004(p=0.351)
+S4_BiS4D_GlobalMV_TTA vs A3_Inception1D_GlobalMV_TTA,777,0.002,+0.002(p=0.279),+0.010(p=0.002),-0.001(p=0.744),-0.000(p=0.996),-0.001(p=0.830)
+Ens_12L_S4+A3+S3TTA vs S4_BiS4D_GlobalMV_TTA,42,0.0029,+0.000(p=0.666),+0.001(p=0.441),+0.004(p=0.004),+0.005(p=0.007),+0.003(p=0.184)
+Ens_12L_S4+A3+S3TTA vs S4_BiS4D_GlobalMV_TTA,123,0.0014,-0.003(p=0.010),+0.000(p=0.881),+0.001(p=0.294),+0.002(p=0.132),+0.006(p=0.054)
+Ens_12L_S4+A3+S3TTA vs S4_BiS4D_GlobalMV_TTA,777,0.0029,+0.001(p=0.208),-0.000(p=0.763),+0.003(p=0.021),+0.003(p=0.101),+0.008(p=0.007)

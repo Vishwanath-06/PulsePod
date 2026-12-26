@@ -1,0 +1,86 @@
+{
+  "seed": 42,
+  "tag": "Ens_L2_L1+L2+LS3",
+  "arch": "Ensemble",
+  "params": 1281083,
+  "members": [
+    "L1_Inception1D_LeadII_GlobalMV_TTA",
+    "L2_CNNLSTM_LeadII_GlobalMV",
+    "LS3_SpikingS4D_LeadII_GlobalMV"
+  ],
+  "weights": {
+    "L1_Inception1D_LeadII_GlobalMV_TTA": 0.55,
+    "L2_CNNLSTM_LeadII_GlobalMV": 0.405,
+    "LS3_SpikingS4D_LeadII_GlobalMV": 0.045
+  },
+  "metrics": {
+    "fold9_macro_auroc": 0.8702,
+    "macro_auroc": 0.8622,
+    "macro_auprc": 0.6903,
+    "macro_f1": 0.6488,
+    "subset_acc": 0.491,
+    "per_class": {
+      "NORM": {
+        "AUROC": 0.9081,
+        "AUPRC": 0.8661,
+        "F1": 0.8194,
+        "threshold": 0.44
+      },
+      "MI": {
+        "AUROC": 0.8345,
+        "AUPRC": 0.6728,
+        "F1": 0.6199,
+        "threshold": 0.32
+      },
+      "STTC": {
+        "AUROC": 0.884,
+        "AUPRC": 0.7062,
+        "F1": 0.6735,
+        "threshold": 0.27
+      },
+      "CD": {
+        "AUROC": 0.8767,
+        "AUPRC": 0.7813,
+        "F1": 0.7023,
+        "threshold": 0.31
+      },
+      "HYP": {
+        "AUROC": 0.8079,
+        "AUPRC": 0.4251,
+        "F1": 0.4288,
+        "threshold": 0.17
+      }
+    },
+    "fold9_thresholds": [
+      0.44,
+      0.32,
+      0.27,
+      0.31,
+      0.17
+    ],
+    "fold9_temperatures": [
+      1.047,
+      0.995,
+      1.039,
+      1.056,
+      1.159
+    ],
+    "ece15_pre": 0.0263,
+    "ece15_post": 0.0227,
+    "adece15_pre": 0.0254,
+    "adece15_post": 0.0228,
+    "brier_pre": 0.1103,
+    "brier_post": 0.1101,
+    "nll_pre": 0.3555,
+    "nll_post": 0.3545,
+    "macro_sens90sp": 0.609,
+    "macro_sens95sp": 0.466,
+    "mi_sens90sp": 0.528,
+    "mi_sens95sp": 0.4033
+  },
+  "energy": {
+    "total_ev_mj": 3.7203,
+    "total_cons_mj": 3.7478,
+    "emp_firing_rates": {}
+  }
+}

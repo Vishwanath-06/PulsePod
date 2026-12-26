@@ -1,0 +1,105 @@
+{
+  "version": "ptbxl_12lead_ssm_v4_global_mv",
+  "models": [
+    {
+      "tag": "S1_BiS4D_GlobalMV",
+      "file": "S1_BiS4D_GlobalMV_deploy.pt",
+      "size_kb": 1495.4,
+      "cpu_p50_ms_1t": 1824.47,
+      "fold10_auroc": 0.9242,
+      "fold10_f1": 0.7463,
+      "fold10_hyp_auroc": 0.8973,
+      "sha256_short": "8b0412456f38"
+    },
+    {
+      "tag": "S2_UniS4D_Streaming",
+      "file": "S2_UniS4D_Streaming_deploy.pt",
+      "size_kb": 1232.7,
+      "cpu_p50_ms_1t": 912.95,
+      "fold10_auroc": 0.9241,
+      "fold10_f1": 0.7486,
+      "fold10_hyp_auroc": 0.897,
+      "sha256_short": "bb06ed2ce263"
+    },
+    {
+      "tag": "S3_SpikingS4D_GlobalMV",
+      "file": "S3_SpikingS4D_GlobalMV_deploy.pt",
+      "size_kb": 898.6,
+      "cpu_p50_ms_1t": 142.58,
+      "fold10_auroc": 0.9179,
+      "fold10_f1": 0.7298,
+      "fold10_hyp_auroc": 0.8962,
+      "sha256_short": "ea9587d5f610"
+    },
+    {
+      "tag": "S4_BiS4D_GlobalMV_TTA",
+      "file": "S4_BiS4D_GlobalMV_TTA_deploy.pt",
+      "size_kb": 1495.8,
+      "cpu_p50_ms_1t": 447.76,
+      "fold10_auroc": 0.9324,
+      "fold10_f1": 0.7629,
+      "fold10_hyp_auroc": 0.9047,
+      "sha256_short": "32277b3e404d"
+    }
+  ],
+  "s2_streaming_profile": {
+    "us_per_sample_1t": 1226.3,
+    "state_kb": 129.3,
+    "trained_parity_err": 2.38e-06
+  },
+  "ensembles": {
+    "S1+S3": {
+      "weights": {
+        "S1": 0.5,
+        "S3": 0.5
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.9272,
+        "macro_auprc": 0.8233,
+        "macro_f1": 0.7455,
+        "subset_acc": 0.6015,
+        "thresholds": [
+          0.51,
+          0.37,
+          0.3,
+          0.37,
+          0.24
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.9491,
+            "AUPRC": 0.9326,
+            "F1": 0.8615,
+            "threshold": 0.51
+          },
+          "MI": {
+            "AUROC": 0.9256,
+            "AUPRC": 0.8344,
+            "F1": 0.7461,
+            "threshold": 0.37
+          },
+          "STTC": {
+            "AUROC": 0.9366,
+            "AUPRC": 0.8343,
+            "F1": 0.7589,
+            "threshold": 0.3
+          },
+          "CD": {
+            "AUROC": 0.9218,
+            "AUPRC": 0.8494,
+            "F1": 0.7548,
+            "threshold": 0.37
+          },
+          "HYP": {
+            "AUROC": 0.9028,
+            "AUPRC": 0.666,
+            "F1": 0.6061,
+            "threshold": 0.24
+          }
+        }
+      }
+    },
+    "S1+A3+S3": null
+  },
+  "delong_tests": {}
+}

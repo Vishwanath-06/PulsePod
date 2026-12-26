@@ -1,0 +1,79 @@
+{
+  "seed": 777,
+  "tag": "A4_CNNLSTM_GlobalMV",
+  "arch": "PTBXL_CNNLSTM",
+  "params": 635102,
+  "best_epoch": 15,
+  "train_minutes": 3.66,
+  "metrics": {
+    "fold9_macro_auroc": 0.9294,
+    "macro_auroc": 0.9259,
+    "macro_auprc": 0.8237,
+    "macro_f1": 0.7464,
+    "subset_acc": 0.6195,
+    "per_class": {
+      "NORM": {
+        "AUROC": 0.946,
+        "AUPRC": 0.9251,
+        "F1": 0.8628,
+        "threshold": 0.45
+      },
+      "MI": {
+        "AUROC": 0.9215,
+        "AUPRC": 0.8306,
+        "F1": 0.7388,
+        "threshold": 0.26
+      },
+      "STTC": {
+        "AUROC": 0.9392,
+        "AUPRC": 0.8437,
+        "F1": 0.7783,
+        "threshold": 0.26
+      },
+      "CD": {
+        "AUROC": 0.9266,
+        "AUPRC": 0.8604,
+        "F1": 0.7646,
+        "threshold": 0.5
+      },
+      "HYP": {
+        "AUROC": 0.8964,
+        "AUPRC": 0.659,
+        "F1": 0.5873,
+        "threshold": 0.32
+      }
+    },
+    "fold9_thresholds": [
+      0.45,
+      0.26,
+      0.26,
+      0.5,
+      0.32
+    ],
+    "fold9_temperatures": [
+      1.376,
+      1.44,
+      1.366,
+      1.298,
+      1.291
+    ],
+    "ece15_pre": 0.0458,
+    "ece15_post": 0.0301,
+    "adece15_pre": 0.0417,
+    "adece15_post": 0.0296,
+    "brier_pre": 0.0844,
+    "brier_post": 0.0826,
+    "nll_pre": 0.2864,
+    "nll_post": 0.2721,
+    "macro_sens90sp": 0.7849,
+    "macro_sens95sp": 0.6472,
+    "mi_sens90sp": 0.7577,
+    "mi_sens95sp": 0.6076
+  },
+  "energy": {
+    "total_cons_mj": 0.3669,
+    "total_ev_mj": 0.3669,
+    "total_fft_mj": null,
+    "emp_firing_rates": {}
+  }
+}

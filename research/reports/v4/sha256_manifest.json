@@ -1,0 +1,102 @@
+[
+  {
+    "file": "checkpoints/LS3_SpikingS4D_LeadII_TTA_deploy.pt",
+    "size_kb": 862.4,
+    "sha256_short": "cd328d52b04c"
+  },
+  {
+    "file": "checkpoints/LS3_SpikingS4D_LeadII_TTA_fold10_logits.npy",
+    "size_kb": 42.4,
+    "sha256_short": "75dee1e3fc28"
+  },
+  {
+    "file": "checkpoints/LS3_SpikingS4D_LeadII_TTA_fold10_probs.npy",
+    "size_kb": 42.4,
+    "sha256_short": "b45ad1b029b1"
+  },
+  {
+    "file": "checkpoints/LS3_SpikingS4D_LeadII_TTA_fold9_logits.npy",
+    "size_kb": 42.2,
+    "sha256_short": "922e7f3e42c8"
+  },
+  {
+    "file": "checkpoints/LS3_SpikingS4D_LeadII_TTA_fold9_probs.npy",
+    "size_kb": 42.2,
+    "sha256_short": "f621894fc7f4"
+  },
+  {
+    "file": "checkpoints/S3_SpikingS4D_GlobalMV_TTA_deploy.pt",
+    "size_kb": 899.1,
+    "sha256_short": "d9d8b9a1fe32"
+  },
+  {
+    "file": "checkpoints/S3_SpikingS4D_GlobalMV_TTA_fold10_logits.npy",
+    "size_kb": 42.4,
+    "sha256_short": "26613e26fa98"
+  },
+  {
+    "file": "checkpoints/S3_SpikingS4D_GlobalMV_TTA_fold10_probs.npy",
+    "size_kb": 42.4,
+    "sha256_short": "fa3b5a2f9cc6"
+  },
+  {
+    "file": "checkpoints/S3_SpikingS4D_GlobalMV_TTA_fold9_logits.npy",
+    "size_kb": 42.2,
+    "sha256_short": "43178f51d8bd"
+  },
+  {
+    "file": "checkpoints/S3_SpikingS4D_GlobalMV_TTA_fold9_probs.npy",
+    "size_kb": 42.2,
+    "sha256_short": "501560a085b5"
+  },
+  {
+    "file": "figures/fig_pareto_energy_auroc.png",
+    "size_kb": 414.7,
+    "sha256_short": "de938567ebd9"
+  },
+  {
+    "file": "figures/fig_reliability_calibration.png",
+    "size_kb": 369.4,
+    "sha256_short": "f20a6e84ebd8"
+  },
+  {
+    "file": "figures/fig_risk_coverage_triage.png",
+    "size_kb": 447.2,
+    "sha256_short": "64ddac987eaf"
+  },
+  {
+    "file": "figures/fig_v4_final_delong_and_gap.png",
+    "size_kb": 639.7,
+    "sha256_short": "cf59f2462958"
+  },
+  {
+    "file": "phase5_paper_report.json",
+    "size_kb": 54.3,
+    "sha256_short": "4a8ce1730665"
+  },
+  {
+    "file": "tables/calibration_temperature_scaling_v4.csv",
+    "size_kb": 2.5,
+    "sha256_short": "d1c1b313b44a"
+  },
+  {
+    "file": "tables/clinical_operating_points_v4.csv",
+    "size_kb": 1.4,
+    "sha256_short": "a3df27fdfa6d"
+  },
+  {
+    "file": "tables/energy_sops_benchmark_v4.csv",
+    "size_kb": 2.3,
+    "sha256_short": "838680b18a86"
+  },
+  {
+    "file": "tables/phase5_delong_bootstrap_v4.csv",
+    "size_kb": 1.4,
+    "sha256_short": "d1094cf8e92e"
+  },
+  {
+    "file": "tables/risk_coverage_triage_v4.csv",
+    "size_kb": 1.6,
+    "sha256_short": "5759f7480a4d"
+  }
+]

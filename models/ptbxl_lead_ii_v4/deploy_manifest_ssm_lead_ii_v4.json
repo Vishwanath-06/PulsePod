@@ -1,0 +1,130 @@
+{
+  "version": "ptbxl_lead_ii_ssm_v4_global_mv",
+  "lead_mode": "lead_II",
+  "models": [
+    {
+      "tag": "LS1_BiS4D_LeadII_GlobalMV_TTA",
+      "file": "LS1_BiS4D_LeadII_GlobalMV_TTA_deploy.pt",
+      "size_kb": 1457.7,
+      "cpu_p50_ms_1t": 444.56,
+      "cpu_p95_ms_1t": 485.23,
+      "fold10_auroc": 0.8576,
+      "fold10_f1": 0.6411,
+      "fold10_hyp_auroc": 0.7986,
+      "sha256_short": "a3877bae605c"
+    },
+    {
+      "tag": "LS2_UniS4D_LeadII_Streaming",
+      "file": "LS2_UniS4D_LeadII_Streaming_deploy.pt",
+      "size_kb": 1194.5,
+      "cpu_p50_ms_1t": 921.5,
+      "cpu_p95_ms_1t": 948.26,
+      "fold10_auroc": 0.8524,
+      "fold10_f1": 0.6269,
+      "fold10_hyp_auroc": 0.7903,
+      "sha256_short": "d86b3318b10e"
+    },
+    {
+      "tag": "LS3_SpikingS4D_LeadII_GlobalMV",
+      "file": "LS3_SpikingS4D_LeadII_GlobalMV_deploy.pt",
+      "size_kb": 862.8,
+      "cpu_p50_ms_1t": 141.5,
+      "cpu_p95_ms_1t": 149.31,
+      "fold10_auroc": 0.857,
+      "fold10_f1": 0.6327,
+      "fold10_hyp_auroc": 0.8015,
+      "sha256_short": "0d9ea1766284"
+    }
+  ],
+  "ls2_streaming_profile": {
+    "us_per_sample_eager_1t": 1129.4,
+    "us_per_sample_jit_1t": 650.6,
+    "rt_headroom_jit_x": 15.4,
+    "state_kb": 129.0,
+    "parity_err_eager": 9.54e-07,
+    "parity_err_jit": 6.56e-07
+  },
+  "spiking_s4d_sops": {
+    "LS3_LeadII": {
+      "firing_rates_fold10": [
+        0.122,
+        0.1473,
+        0.2109
+      ],
+      "mean_firing_rate": 0.1601,
+      "dense_stem_macs": 16168000,
+      "dense_ssm_blocks_macs": 12288000,
+      "event_driven_ssm_sops": 5199053,
+      "ssm_block_op_reduction_pct": 57.7,
+      "total_dense_macs_M": 28.473
+    },
+    "S3_12Lead_ref": {
+      "firing_rates_fold10": [
+        0.1292,
+        0.1738,
+        0.2445
+      ],
+      "mean_firing_rate": 0.1825,
+      "dense_stem_macs": 20832000,
+      "dense_ssm_blocks_macs": 12288000,
+      "event_driven_ssm_sops": 5337088,
+      "ssm_block_op_reduction_pct": 56.6,
+      "total_dense_macs_M": 33.137
+    }
+  },
+  "ensembles": {
+    "LS1+LS3": {
+      "weights": {
+        "LS1": 0.6,
+        "LS3": 0.4
+      },
+      "fold10_metrics": {
+        "macro_auroc": 0.861,
+        "macro_auprc": 0.6894,
+        "macro_f1": 0.6412,
+        "subset_acc": 0.4558,
+        "thresholds": [
+          0.45,
+          0.28,
+          0.25,
+          0.28,
+          0.15
+        ],
+        "per_class": {
+          "NORM": {
+            "AUROC": 0.9068,
+            "AUPRC": 0.8683,
+            "F1": 0.8143,
+            "threshold": 0.45
+          },
+          "MI": {
+            "AUROC": 0.834,
+            "AUPRC": 0.6704,
+            "F1": 0.61,
+            "threshold": 0.28
+          },
+          "STTC": {
+            "AUROC": 0.8805,
+            "AUPRC": 0.7023,
+            "F1": 0.6689,
+            "threshold": 0.25
+          },
+          "CD": {
+            "AUROC": 0.878,
+            "AUPRC": 0.778,
+            "F1": 0.6881,
+            "threshold": 0.28
+          },
+          "HYP": {
+            "AUROC": 0.8059,
+            "AUPRC": 0.4277,
+            "F1": 0.4244,
+            "threshold": 0.15
+          }
+        }
+      }
+    },
+    "LS1+L1+LS3": null
+  },
+  "delong_tests": {}
+}

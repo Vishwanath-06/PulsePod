@@ -1,0 +1,10 @@
+Matchup,Seed,Δ_Macro,NORM,MI,STTC,CD,HYP
+LS3_SpikingS4D_LeadII_GlobalMV vs L3_MultiScaleSNN_LeadII_GlobalMV,42,0.0066,+0.000(p=0.867),+0.004(p=0.344),-0.001(p=0.822),+0.013(p=0.003),+0.016(p=0.051)
+LS3_SpikingS4D_LeadII_GlobalMV vs L3_MultiScaleSNN_LeadII_GlobalMV,123,0.0061,+0.001(p=0.691),+0.001(p=0.799),+0.000(p=0.920),+0.014(p=0.004),+0.014(p=0.068)
+LS3_SpikingS4D_LeadII_GlobalMV vs L3_MultiScaleSNN_LeadII_GlobalMV,777,-0.0001,-0.001(p=0.591),-0.003(p=0.605),-0.000(p=0.935),+0.003(p=0.437),+0.000(p=0.959)
+LS1_BiS4D_LeadII_GlobalMV_TTA vs L1_Inception1D_LeadII_GlobalMV_TTA,42,-0.0016,-0.001(p=0.692),-0.001(p=0.682),-0.004(p=0.088),+0.002(p=0.542),-0.005(p=0.373)
+LS1_BiS4D_LeadII_GlobalMV_TTA vs L1_Inception1D_LeadII_GlobalMV_TTA,123,-0.0017,+0.002(p=0.271),-0.004(p=0.230),-0.001(p=0.708),+0.001(p=0.721),-0.006(p=0.306)
+LS1_BiS4D_LeadII_GlobalMV_TTA vs L1_Inception1D_LeadII_GlobalMV_TTA,777,0.0018,+0.003(p=0.134),+0.005(p=0.147),+0.003(p=0.156),-0.002(p=0.667),-0.001(p=0.838)
+Ens_L2_L1+L2+LS3 vs L1_Inception1D_LeadII_GlobalMV_TTA,42,0.003,+0.001(p=0.113),+0.003(p=0.086),+0.002(p=0.084),+0.004(p=0.003),+0.005(p=0.073)
+Ens_L2_L1+L2+LS3 vs L1_Inception1D_LeadII_GlobalMV_TTA,123,0.0032,+0.003(p=0.002),+0.002(p=0.154),+0.002(p=0.026),+0.002(p=0.329),+0.007(p=0.033)
+Ens_L2_L1+L2+LS3 vs L1_Inception1D_LeadII_GlobalMV_TTA,777,0.0037,+0.004(p=0.000),+0.005(p=0.006),+0.003(p=0.032),+0.004(p=0.029),+0.004(p=0.095)
