@@ -124,7 +124,9 @@ Equal 3-trial Fold-9 hyperparameter sweeps selected `lr = 2e-3, wd = 5e-3` for a
 | `SpikingS4D_10s` (`Full 10s`) | 221,544 | `0.9222 ± 0.0012` | `0.7391 ± 0.0053` | `0.8996 ± 0.0035` | `0.0355 → 0.0294` | `0.1444 mJ` |
 | `MultiScaleSNN_10s` (`Full 10s`) | 180,074 | `0.9210 ± 0.0014` | `0.7357 ± 0.0039` | `0.8964 ± 0.0032` | `0.0331 → 0.0271` | `0.0431 mJ` |
 
-* **Key Finding (Scoped Win):** The training recipe effect (`+0.0055 ± 0.0014` on `Spiking-S4D`, `+0.0043 ± 0.0012` on `MultiScale-SNN`, both `p < 0.001`) dominates architecture choice. Under `2.5s + TTA7`, `Spiking-S4D` significantly beats `MultiScale-SNN` (**`Δ = +0.0024 ± 0.0010`**, 5/5 wins, patient-bootstrap 95% CI `[+0.0006, +0.0042]`, `p = 0.005`); on full 10s, the gap is non-significant (`+0.0012 ± 0.0020`, CI `[-0.0008, +0.0033]`, `p = 0.240`).
+* **Key Finding (Scoped Win):** The training recipe effect (`+0.0055 ± 0.0014` on `Spiking-S4D`, `+0.0043 ± 0.0012` on `MultiScale-SNN`, both `p < 0.001`) dominates architecture choice. Under `2.5s + TTA7`, `Spiking-S4D` significantly beats `MultiScale-SNN` (**`Δ = +0.0024 ± 0.0010`**, 5/5 wins, patient-bootstrap 95% CI `[+0.0006, +0.0042]`, `p = 0.005`); on full 10s, the gap is non-significant (`+0.0012 ± 0.0020`, CI `[-0.0008, +0.0033]`, `p = 0.240`).
+
+![Item 1 Fair 2x2 Architecture vs Recipe Interaction](assets/item1_fair_2x2_interaction.png)
 
 #### Item 2 — Spike-Free ReLU Twins (`n = 5` seeds, locked `2.5s + TTA7`)
 
@@ -133,7 +135,9 @@ Equal 3-trial Fold-9 hyperparameter sweeps selected `lr = 2e-3, wd = 5e-3` for a
 | **S4D** (`SpikingS4D` vs. `S4D_ReLU_Twin`) | `0.9277 ± 0.0007` | `0.9299 ± 0.0006` | **`−0.0022 ± 0.0010`** (`[-0.0039, -0.0004]`, `p=0.018`) | `−0.0021` *(4/5 better)* | `0.2571` vs `0.3226 mJ` (**`+20.3%`**) |
 | **MultiScale** (`SNN T=12` vs. `CNN T=1`) | `0.9253 ± 0.0010` | `0.9285 ± 0.0010` | **`−0.0031 ± 0.0019`** (`[-0.0049, -0.0014]`, `p=0.001`) | `−0.0032` *(4/5 better)* | `0.0710` vs `0.1003 mJ` (**`+29.2%`**) |
 
-* **Key Finding:** Binary spiking incurs a modest, consistent **`0.0022–0.0031`** AUROC tax (within the pre-registered `0.005` tolerance) while improving raw pre-scaling calibration on **4/5 seeds** in both families. However, see [SRAM-Aware Energy Accounting](#energy-sram-accounting-calibration--triage) below—including on-chip SRAM changes the `T=12` MultiScale efficiency conclusion.
+* **Key Finding:** Binary spiking incurs a modest, consistent **`0.0022–0.0031`** AUROC tax (within the pre-registered `0.005` tolerance) while improving raw pre-scaling calibration on **4/5 seeds** in both families. However, see [SRAM-Aware Energy Accounting](#energy-sram-accounting-calibration--triage) below—including on-chip SRAM changes the `T=12` MultiScale efficiency conclusion.
+
+![Item 2 Spike-Free ReLU Twins AUROC, Energy & Calibration](assets/item2_twins_auroc_energy_ece.png)
 
 #### Item 3 — Lead-II 10-Seed Matched Neuromorphic Benchmark (`n = 10` seeds, 35 epochs, zero drops)
 
@@ -142,7 +146,9 @@ Equal 3-trial Fold-9 hyperparameter sweeps selected `lr = 2e-3, wd = 5e-3` for a
 | **`LS3_SpikingS4D_10s`** | 212,216 | **`0.8543 ± 0.0030`** | **`0.6336 ± 0.0055`** | **`0.8706 ± 0.0037`** | **`0.7967 ± 0.0060`** | `0.0319 → 0.0264` | `0.1230 mJ` |
 | `L3_MultiScaleSNN_35ep` | 170,746 | `0.8503 ± 0.0016` | `0.6282 ± 0.0035` | `0.8636 ± 0.0033` | `0.7880 ± 0.0041` | `0.0336 → 0.0315` | `0.0243 mJ` |
 
-* **Key Finding (PASS):** Eliminating the v4 epoch confounder confirms a statistically significant Lead-II win for `LS3_SpikingS4D` (**`Δ = +0.0040 ± 0.0042`**, **8/10 seed wins**, paired `t = +3.02`, `p = 0.0145`, 95% Student-$t$ CI `[+0.0010, +0.0070]`, patient-bootstrap `p = 0.0050`), concentrated in conduction disorders (`CD +0.0070`), hypertrophy (`HYP +0.0087`), and post-temperature calibration (`ECE 0.0264` vs. `0.0315`), at `~5×` higher compute energy.
+* **Key Finding (PASS):** Eliminating the v4 epoch confounder confirms a statistically significant Lead-II win for `LS3_SpikingS4D` (**`Δ = +0.0040 ± 0.0042`**, **8/10 seed wins**, paired `t = +3.02`, `p = 0.0145`, 95% Student-$t$ CI `[+0.0010, +0.0070]`, patient-bootstrap `p = 0.0050`), concentrated in conduction disorders (`CD +0.0070`), hypertrophy (`HYP +0.0087`), and post-temperature calibration (`ECE 0.0264` vs. `0.0315`), at `~5×` higher compute energy.
+
+![Item 3 Lead-II 10-Seed Paired Comparison](assets/item3_leadii_10seed_paired.png)
 
 ![Paired DeLong Significance & Neuromorphic Spiking-S4D Domain Gap](assets/fig_v4_final_delong_and_gap.png)
 
@@ -173,7 +179,10 @@ All frozen PTB-XL **Seed-42** checkpoints, `GlobalMV` scalers, Fold-9 decision t
 * **Consistent Architectural Ordering (`6/6` External Replications):** Every core PTB-XL neuromorphic ordering transfers zero-shot across all 3 unseen hospitals and both label maps—**12-Lead `Item1_SpikingS4D_TTA7` beats `Item1_MultiScaleSNN_TTA7` 6/6** (`+0.0015` to `+0.0055`), **Lead-II `LS3_SpikingS4D` beats `L3_MultiScaleSNN` 6/6** (`+0.0039` to `+0.0109`), and both ReLU twins stay slightly ahead of their spiking twins (`+0.001–0.005`).
 * **Transparent Diagnosis of External Shifts:**
   * *Georgia Broad `MI` drop (`0.864 → 0.810`):* Under Primary labels, Georgia contains only 7 MI ECGs (flagged N/A); under Broad labels, 98.5% of the 462 MI positives are isolated `"abnormal Q wave"` codes (`164917005`) rather than confirmed infarction, while `NORM/STTC/CD/HYP` remain strong (`0.81–0.91`).
-  * *Ningbo Primary ECE (`~0.12–0.14` vs. Broad `~0.043–0.059`):* Strict Primary filtering shifts Ningbo base rates sharply (`STTC` rises to 59.3% of scored records; `MI` is 1.0%), illustrating that scalar temperature scaling corrects confidence scale (still improving Ningbo Primary Brier score on **9/10** models) but cannot correct large label-prevalence shifts without prior adjustment.
+  * *Ningbo Primary ECE (`~0.12–0.14` vs. Broad `~0.043–0.059`):* Strict Primary filtering shifts Ningbo base rates sharply (`STTC` rises to 59.3% of scored records; `MI` is 1.0%), illustrating that scalar temperature scaling corrects confidence scale (still improving Ningbo Primary Brier score on **9/10** models) but cannot correct large label-prevalence shifts without prior adjustment.
+
+![Item 7 External Multi-Site Rank Preservation (Primary)](assets/item7_external_rank_preservation_primary.png)
+![Item 7 External Primary vs Broad & Calibration](assets/item7_external_primary_vs_broad_and_calibration.png)
 
 ---
 
@@ -194,7 +203,9 @@ Using standard 45 nm CMOS constants (Horowitz 2014: `4.6 pJ` FP32 MAC, `0.9 pJ` 
 | `SpikingS4D_DW_LowE (DW-stem, k3)` | 129,276 | `0.9184 ± 0.0014` | `0.9185 (+0.0001)` | `0.0453 mJ` | `0.0719 mJ` | `0.0271 mJ` | Sub-0.03 mJ INT8 total energy |
 | `MultiScaleSNN_T4_LowE (T=4, k7)` | 180,074 | `0.9176 ± 0.0004` | `0.9176 (-0.0000)` | `0.0504 mJ` | `0.0763 mJ` | **`0.0109 mJ`** | Ultra-low INT8 energy (`0.0031 mJ` at `k=2`) |
 
-* **Architectural Lesson:** Stripping cross-lead mixing via a depthwise-separable stem (`SpikingS4D_DW_LowE`) degrades spiking AUROC by `−0.0078` (more than twice the `−0.0031` drop on its ReLU twin), and firing-rate penalties (`fr_w ∈ {0.01, 0.1, 1.0}`) hurt Fold-9 AUROC while barely moving total SRAM-inclusive energy. Keeping the dense stem and trimming inference crops (`k=7 → k=3`, zero retraining) is strictly superior (`0.9252` at `0.1102 mJ` compute). Under INT8 PTQ, S4D recurrent state reads/writes dominate remaining energy (`0.0632` vs. `0.0653 mJ`), making stateful-SSM SRAM quantization an important next hardware target.
+* **Architectural Lesson:** Stripping cross-lead mixing via a depthwise-separable stem (`SpikingS4D_DW_LowE`) degrades spiking AUROC by `−0.0078` (more than twice the `−0.0031` drop on its ReLU twin), and firing-rate penalties (`fr_w ∈ {0.01, 0.1, 1.0}`) hurt Fold-9 AUROC while barely moving total SRAM-inclusive energy. Keeping the dense stem and trimming inference crops (`k=7 → k=3`, zero retraining) is strictly superior (`0.9252` at `0.1102 mJ` compute). Under INT8 PTQ, S4D recurrent state reads/writes dominate remaining energy (`0.0632` vs. `0.0653 mJ`), making stateful-SSM SRAM quantization an important next hardware target.
+
+![Item 4 Compute-Only vs Compute+SRAM 45 nm Energy Pareto](assets/item4_compute_vs_sram_pareto.png)
 
 ![45 nm CMOS Energy vs Fold 10 Macro-AUROC Pareto Frontier](assets/fig_pareto_energy_auroc.png)
 
@@ -382,11 +393,11 @@ PulsePod/
 │   ├── 09a-multiseed-12lead.ipynb                  # 3-seed (42, 123, 777) 12-lead stability benchmark (18 runs)
 │   ├── 09b-multiseed-lead-ii.ipynb                 # 3-seed (42, 123, 777) Lead-II stability benchmark (18 runs)
 │   ├── 09c-multiseed-tables-and-latex.ipynb        # 36-run aggregation, deep ensembles & IEEE LaTeX Tables I-III
-│   ├── 10a-phasea-crop-rescore.ipynb               # Zero-training multi-crop rescore (k=1,2,3,5,7) on 3-seed checkpoints
-│   ├── 10b-item1-fair-2x2.ipynb                    # Pre-registered 5-seed fair 2x2 (Spiking-S4D vs MultiScale-SNN)
-│   ├── 10c-item2-spike-free-twins.ipynb            # Pre-registered 5-seed spike-free ReLU twin ablation
-│   ├── 10d-item3-leadii-10seed.ipynb               # Pre-registered 10-seed matched 35-epoch Lead-II study
-│   ├── 10e-item4-low-energy-sram-int8.ipynb        # DW-stem, T=4 SNN, SRAM-aware 45 nm accounting & INT8 PTQ
+│   ├── 10a_phasea_crop_rescore.ipynb               # Zero-training multi-crop rescore (k=1,2,3,5,7) on 3-seed checkpoints
+│   ├── 10b_item1_fair_2x2.ipynb                    # Pre-registered 5-seed fair 2x2 (Spiking-S4D vs MultiScale-SNN)
+│   ├── 10c_item2_spike_free_twins.ipynb            # Pre-registered 5-seed spike-free ReLU twin ablation
+│   ├── 10d_item3_leadii_10seed.ipynb               # Pre-registered 10-seed matched 35-epoch Lead-II study
+│   ├── 10e_item4_low_energy_sram_int8.ipynb        # DW-stem, T=4 SNN, SRAM-aware 45 nm accounting & INT8 PTQ
 │   ├── 10e_build_external_ecg_dataset.ipynb        # SHA-256 verified PhysioNet 2021 external cohort builder (N=55,496)
 │   ├── 10f_item7_external_physionet2021.ipynb      # Zero-shot 3-hospital validation (Chapman, Ningbo, Georgia)
 │   └── reports/
