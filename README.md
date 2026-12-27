@@ -8,7 +8,7 @@
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.6%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![snnTorch](https://img.shields.io/badge/snnTorch-0.9.4%2B-0284C7)](https://snntorch.readthedocs.io/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.50%2B-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![Release](https://img.shields.io/github/v/release/Vishwanath-06/PulsePod?label=Release&color=059669)](https://github.com/Vishwanath-06/PulsePod/releases)
+[![Release](https://img.shields.io/github/v/release/Vishwanath-06/PulsePod?label=Release&color=059669)](https://github.com/Vishwanath-06/PulsePod/releases/latest)
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/vishwanath-06/pulsepod?utm_source=readme&utm_medium=badge)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F172A)](LICENSE)
 
