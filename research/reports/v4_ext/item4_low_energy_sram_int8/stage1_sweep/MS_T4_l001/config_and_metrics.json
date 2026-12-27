@@ -1,0 +1,27 @@
+{
+  "arm": "MS_T4_l001",
+  "arch": "PTBXL_MultiScaleSNN",
+  "spiking": true,
+  "stem_lif": false,
+  "num_steps": 4,
+  "fr_w": 0.01,
+  "seed": 42,
+  "best_epoch": 35,
+  "train_minutes": 4.26,
+  "params": 180074,
+  "fold9_macro_auroc": 0.9225,
+  "fold9_by_crop": {
+    "k2": 0.919,
+    "k3": 0.9208,
+    "k7": 0.9225
+  },
+  "fold9_energy_k7_comp_mj": 0.0454,
+  "fold9_energy_k7_sram_mj": 0.0713,
+  "fold9_fr": {
+    "lif1": 0.0706,
+    "lif2": 0.0836,
+    "lif3": 0.1274,
+    "lif4": 0.2066,
+    "lif_out": 0.1429
+  }
+}

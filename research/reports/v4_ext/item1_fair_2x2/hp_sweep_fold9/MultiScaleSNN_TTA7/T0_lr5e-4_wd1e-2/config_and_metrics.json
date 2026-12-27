@@ -1,0 +1,15 @@
+{
+  "arm": "MultiScaleSNN_TTA7",
+  "arch": "PTBXL_MultiScaleSNN",
+  "crop_len": 250,
+  "seed": 42,
+  "lr": 0.0005,
+  "wd": 0.01,
+  "epochs": 35,
+  "patience": 8,
+  "warmup": 3,
+  "best_epoch": 35,
+  "train_minutes": 7.93,
+  "params": 180074,
+  "fold9_macro_auroc": 0.9252
+}

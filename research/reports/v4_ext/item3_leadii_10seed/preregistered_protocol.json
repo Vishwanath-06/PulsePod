@@ -1,0 +1,28 @@
+{
+  "experiment": "Item3_LeadII_10Seed_LS3_vs_L3_Matched35Ep",
+  "seeds": [
+    42,
+    123,
+    777,
+    2024,
+    31337,
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "shared_training": {
+    "epochs": 35,
+    "patience": 8,
+    "warmup_epochs": 3,
+    "batch_size": 128,
+    "lr": 0.001,
+    "wd": 0.005,
+    "grad_clip": 1.0,
+    "fp32": true,
+    "crop_len": null,
+    "note": "Both LS3 and L3 matched at 35 epochs (eliminating 09b's 25-vs-35 epoch confounder)."
+  },
+  "pass_mark": "Claim a Lead-II win only if the 95% paired Student-t CI across all 10 seeds excludes 0; drop no seed; otherwise report 'comparable on Lead-II'."
+}

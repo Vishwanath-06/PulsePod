@@ -1,0 +1,15 @@
+{
+  "arm": "SpikingS4D_TTA7",
+  "arch": "PTBXL_SpikingS4D",
+  "crop_len": 250,
+  "seed": 42,
+  "lr": 0.002,
+  "wd": 0.005,
+  "epochs": 35,
+  "patience": 8,
+  "warmup": 3,
+  "best_epoch": 29,
+  "train_minutes": 9.79,
+  "params": 221544,
+  "fold9_macro_auroc": 0.9304
+}

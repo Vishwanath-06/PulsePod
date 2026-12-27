@@ -1,0 +1,130 @@
+{
+  "classes": [
+    "NORM",
+    "MI",
+    "STTC",
+    "CD",
+    "HYP"
+  ],
+  "min_positives_evaluable": 50,
+  "primary": {
+    "MI": {
+      "164865005": "myocardial infarction",
+      "57054005": "acute MI",
+      "54329005": "anterior MI",
+      "164867002": "old MI"
+    },
+    "STTC": {
+      "428750005": "nonspecific ST-T abnormality",
+      "55930002": "ST changes",
+      "164930006": "ST interval abnormal",
+      "164934002": "T wave abnormal",
+      "164861001": "myocardial ischemia",
+      "426434006": "anterior ischemia",
+      "425419005": "inferior ischemia",
+      "425623009": "lateral ischemia",
+      "413444003": "acute ischemia",
+      "413844008": "chronic ischemia",
+      "111975006": "prolonged QT"
+    },
+    "CD": {
+      "6374002": "bundle branch block",
+      "733534002": "complete LBBB",
+      "713427006": "complete RBBB",
+      "164909002": "LBBB",
+      "59118001": "RBBB",
+      "713426002": "incomplete RBBB",
+      "251120003": "incomplete LBBB",
+      "445118002": "left anterior fascicular block",
+      "445211001": "left posterior fascicular block",
+      "698252002": "nonspecific intraventricular conduction disorder",
+      "270492004": "1st degree AV block",
+      "233917008": "AV block",
+      "195042002": "2nd degree AV block",
+      "426183003": "Mobitz II",
+      "28189009": "Mobitz II (alternate code)",
+      "54016002": "Mobitz I",
+      "27885002": "complete heart block",
+      "195060002": "ventricular pre-excitation",
+      "74390002": "WPW"
+    },
+    "HYP": {
+      "164873001": "LVH",
+      "89792004": "RVH",
+      "266249003": "ventricular hypertrophy",
+      "67741000119109": "left atrial enlargement",
+      "446813000": "left atrial hypertrophy",
+      "253352002": "left atrial abnormality",
+      "446358003": "right atrial hypertrophy",
+      "253339007": "right atrial abnormality",
+      "195126007": "atrial hypertrophy"
+    },
+    "NORM_only_these_codes": {
+      "426783006": "sinus rhythm"
+    }
+  },
+  "broad": {
+    "MI": {
+      "164865005": "myocardial infarction",
+      "57054005": "acute MI",
+      "54329005": "anterior MI",
+      "164867002": "old MI",
+      "164917005": "abnormal Q wave"
+    },
+    "STTC": {
+      "428750005": "nonspecific ST-T abnormality",
+      "55930002": "ST changes",
+      "164930006": "ST interval abnormal",
+      "164934002": "T wave abnormal",
+      "164861001": "myocardial ischemia",
+      "426434006": "anterior ischemia",
+      "425419005": "inferior ischemia",
+      "425623009": "lateral ischemia",
+      "413444003": "acute ischemia",
+      "413844008": "chronic ischemia",
+      "111975006": "prolonged QT",
+      "429622005": "ST depression",
+      "59931005": "T wave inversion"
+    },
+    "CD": {
+      "6374002": "bundle branch block",
+      "733534002": "complete LBBB",
+      "713427006": "complete RBBB",
+      "164909002": "LBBB",
+      "59118001": "RBBB",
+      "713426002": "incomplete RBBB",
+      "251120003": "incomplete LBBB",
+      "445118002": "left anterior fascicular block",
+      "445211001": "left posterior fascicular block",
+      "698252002": "nonspecific intraventricular conduction disorder",
+      "270492004": "1st degree AV block",
+      "233917008": "AV block",
+      "195042002": "2nd degree AV block",
+      "426183003": "Mobitz II",
+      "28189009": "Mobitz II (alternate code)",
+      "54016002": "Mobitz I",
+      "27885002": "complete heart block",
+      "195060002": "ventricular pre-excitation",
+      "74390002": "WPW"
+    },
+    "HYP": {
+      "164873001": "LVH",
+      "89792004": "RVH",
+      "266249003": "ventricular hypertrophy",
+      "67741000119109": "left atrial enlargement",
+      "446813000": "left atrial hypertrophy",
+      "253352002": "left atrial abnormality",
+      "446358003": "right atrial hypertrophy",
+      "253339007": "right atrial abnormality",
+      "195126007": "atrial hypertrophy",
+      "55827005": "left ventricular high voltage"
+    },
+    "NORM_only_these_codes": {
+      "426783006": "sinus rhythm",
+      "426177001": "sinus bradycardia",
+      "427084000": "sinus tachycardia",
+      "427393009": "sinus arrhythmia"
+    }
+  },
+  "frozen_map_sha256": "07e3f01170c2b2e9"
+}

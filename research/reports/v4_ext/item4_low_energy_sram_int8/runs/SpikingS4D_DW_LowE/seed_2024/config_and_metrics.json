@@ -1,0 +1,95 @@
+{
+  "arm": "SpikingS4D_DW_LowE",
+  "arch": "PTBXL_SpikingS4D_DW",
+  "spiking": true,
+  "stem_lif": false,
+  "num_steps": 4,
+  "fr_w": 0.0,
+  "seed": 2024,
+  "best_epoch": 35,
+  "train_minutes": 9.18,
+  "params": 129276,
+  "fold9_macro_auroc": 0.9262,
+  "fold9_by_crop": {
+    "k2": 0.9233,
+    "k3": 0.9252,
+    "k7": 0.9262
+  },
+  "fold9_energy_k7_comp_mj": 0.1056,
+  "fold9_energy_k7_sram_mj": 0.1677,
+  "fold9_fr": {
+    "blocks.0.lif": 0.1168,
+    "blocks.1.lif": 0.152,
+    "blocks.2.lif": 0.2028
+  },
+  "fold10_by_crop": {
+    "k2": {
+      "crops": 2,
+      "fold9_auroc": 0.9233,
+      "fold10_auroc": 0.9184,
+      "fold10_int8_auroc": 0.9185,
+      "int8_delta": 0.0001,
+      "fold10_f1": 0.7464,
+      "fold10_hyp": 0.8971,
+      "ece15_pre": 0.0285,
+      "ece15_post": 0.0244,
+      "brier_post": 0.0858,
+      "est_comp_ev_fp32_mj": 0.0302,
+      "est_comp_cons_fp32_mj": 0.0443,
+      "est_sram_fp32_mj": 0.0178,
+      "est_total_ev_sram_fp32_mj": 0.0479,
+      "est_comp_ev_int8_mj": 0.0016,
+      "est_total_ev_sram_int8_mj": 0.018
+    },
+    "k3": {
+      "crops": 3,
+      "fold9_auroc": 0.9252,
+      "fold10_auroc": 0.9204,
+      "fold10_int8_auroc": 0.9205,
+      "int8_delta": 0.0001,
+      "fold10_f1": 0.7448,
+      "fold10_hyp": 0.8996,
+      "ece15_pre": 0.0259,
+      "ece15_post": 0.0222,
+      "brier_post": 0.085,
+      "est_comp_ev_fp32_mj": 0.0453,
+      "est_comp_cons_fp32_mj": 0.0664,
+      "est_sram_fp32_mj": 0.0266,
+      "est_total_ev_sram_fp32_mj": 0.0719,
+      "est_comp_ev_int8_mj": 0.0024,
+      "est_total_ev_sram_int8_mj": 0.0271
+    },
+    "k7": {
+      "crops": 7,
+      "fold9_auroc": 0.9262,
+      "fold10_auroc": 0.9214,
+      "fold10_int8_auroc": 0.9215,
+      "int8_delta": 0.0,
+      "fold10_f1": 0.7463,
+      "fold10_hyp": 0.9003,
+      "ece15_pre": 0.0288,
+      "ece15_post": 0.0263,
+      "brier_post": 0.0845,
+      "est_comp_ev_fp32_mj": 0.1056,
+      "est_comp_cons_fp32_mj": 0.1549,
+      "est_sram_fp32_mj": 0.0621,
+      "est_total_ev_sram_fp32_mj": 0.1677,
+      "est_comp_ev_int8_mj": 0.0057,
+      "est_total_ev_sram_int8_mj": 0.0632
+    }
+  },
+  "energy_per_crop": {
+    "comp_ev_fp32_mj": 0.015085,
+    "comp_cons_fp32_mj": 0.02213,
+    "sram_fp32_mj": 0.008878,
+    "total_ev_sram_fp32_mj": 0.023962,
+    "comp_ev_int8_mj": 0.000814,
+    "total_ev_sram_int8_mj": 0.009024,
+    "stem_fp32_mj": 0.002609,
+    "emp_firing_rates": {
+      "blocks.0.lif": 0.1168,
+      "blocks.1.lif": 0.1507,
+      "blocks.2.lif": 0.2011
+    }
+  }
+}

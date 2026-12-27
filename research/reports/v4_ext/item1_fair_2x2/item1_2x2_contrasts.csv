@@ -1,0 +1,5 @@
+Contrast,Comparison,Mean_Δ_±_Std,Seed_Diffs,Wins,Patient_Boot_95CI,p_PatBoot,Seed_t_95CI,PerSeed_BootSig
+Model Δ (Full 10s),SpikingS4D_10s - MultiScaleSNN_10s,+0.0012 ± 0.0020,"[-0.002, 0.0022, 0.0027, 0.0005, 0.0027]",4/5,"[-0.0008, +0.0033]",0.24,"[-0.0013, +0.0037]",0/5
+Model Δ (2.5s + TTA7),SpikingS4D_TTA7 - MultiScaleSNN_TTA7,+0.0024 ± 0.0010,"[0.0029, 0.0016, 0.0038, 0.0022, 0.0016]",5/5,"[+0.0006, +0.0042]",0.005,"[+0.0012, +0.0036]",2/5
+Recipe Δ (Spiking-S4D),SpikingS4D_TTA7 - SpikingS4D_10s,+0.0055 ± 0.0014,"[0.0072, 0.0047, 0.0054, 0.0066, 0.0037]",5/5,"[+0.0037, +0.0072]",0.0,"[+0.0038, +0.0073]",5/5
+Recipe Δ (MultiScale-SNN),MultiScaleSNN_TTA7 - MultiScaleSNN_10s,+0.0043 ± 0.0012,"[0.0023, 0.0053, 0.0043, 0.005, 0.0048]",5/5,"[+0.0026, +0.0062]",0.0,"[+0.0029, +0.0058]",4/5

@@ -1,0 +1,73 @@
+{
+  "sources": {
+    "chapman_shaoxing": "https://physionet-open.s3.amazonaws.com/ecg-arrhythmia/ecg-arrhythmia-1.0.0.zip (SHA-256 verified against https://physionet.org/files/challenge-2021/1.0.3)",
+    "ningbo": "https://physionet-open.s3.amazonaws.com/ecg-arrhythmia/ecg-arrhythmia-1.0.0.zip (SHA-256 verified against https://physionet.org/files/challenge-2021/1.0.3)",
+    "georgia": "https://physionet.org/files/challenge-2021/1.0.3 (SHA-256 verified)"
+  },
+  "excluded_sites": [
+    "PTB",
+    "PTB-XL",
+    "CPSC 2018",
+    "INCART"
+  ],
+  "frozen_label_map_sha256": "07e3f01170c2b2e9",
+  "stored_counts": {
+    "chapman_shaoxing": 10247,
+    "ningbo": 34905,
+    "georgia": 10344
+  },
+  "positives": {
+    "primary": {
+      "chapman_shaoxing": {
+        "scored_records": 4986,
+        "NORM": 1365,
+        "MI": 39,
+        "STTC": 2821,
+        "CD": 1209,
+        "HYP": 21
+      },
+      "ningbo": {
+        "scored_records": 16315,
+        "NORM": 4359,
+        "MI": 160,
+        "STTC": 9679,
+        "CD": 3792,
+        "HYP": 737
+      },
+      "georgia": {
+        "scored_records": 8443,
+        "NORM": 1716,
+        "MI": 7,
+        "STTC": 4659,
+        "CD": 2201,
+        "HYP": 2182
+      }
+    },
+    "broad": {
+      "chapman_shaoxing": {
+        "scored_records": 8564,
+        "NORM": 4207,
+        "MI": 257,
+        "STTC": 2866,
+        "CD": 1209,
+        "HYP": 1314
+      },
+      "ningbo": {
+        "scored_records": 28927,
+        "NORM": 14543,
+        "MI": 919,
+        "STTC": 10213,
+        "CD": 3792,
+        "HYP": 4814
+      },
+      "georgia": {
+        "scored_records": 9399,
+        "NORM": 2561,
+        "MI": 462,
+        "STTC": 4887,
+        "CD": 2201,
+        "HYP": 2182
+      }
+    }
+  }
+}

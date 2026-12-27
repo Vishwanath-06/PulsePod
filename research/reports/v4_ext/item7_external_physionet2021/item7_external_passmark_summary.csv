@@ -1,0 +1,13 @@
+Site,Track,Labels,N_ECGs,Evaluable_Classes,Spearman_rho,p_Spearman,FrozenT_ECE_Improved,Top_Model,Top_AUROC
+chapman_shaoxing,12-Lead,primary,4986,"NORM, STTC, CD",0.6727,0.033,8/10,Ens_12L_S4+A3+S3TTA,0.9284
+chapman_shaoxing,12-Lead,broad,8564,"NORM, MI, STTC, CD, HYP",0.8424,0.0022,6/10,Ens_12L_S4+A3+S3TTA,0.9371
+chapman_shaoxing,Lead-II,primary,4986,"NORM, STTC, CD",0.7714,0.0724,5/6,L1_Inception1D_LeadII_TTA,0.9009
+chapman_shaoxing,Lead-II,broad,8564,"NORM, MI, STTC, CD, HYP",0.9429,0.0048,6/6,Ens_L2_L1+L2+LS3,0.8486
+ningbo,12-Lead,primary,16315,"NORM, MI, STTC, CD, HYP",0.6727,0.033,0/10,Ens_12L_S4+A3+S3TTA,0.9306
+ningbo,12-Lead,broad,28927,"NORM, MI, STTC, CD, HYP",0.7939,0.0061,4/10,Ens_12L_S4+A3+S3TTA,0.9392
+ningbo,Lead-II,primary,16315,"NORM, MI, STTC, CD, HYP",0.9429,0.0048,1/6,Ens_L2_L1+L2+LS3,0.8663
+ningbo,Lead-II,broad,28927,"NORM, MI, STTC, CD, HYP",0.8286,0.0416,6/6,Ens_L2_L1+L2+LS3,0.8567
+georgia,12-Lead,primary,8443,"NORM, STTC, CD, HYP",0.5471,0.1017,9/10,A4_CNNLSTM,0.8674
+georgia,12-Lead,broad,9399,"NORM, MI, STTC, CD, HYP",0.5,0.1411,10/10,A4_CNNLSTM,0.812
+georgia,Lead-II,primary,8443,"NORM, STTC, CD, HYP",0.9429,0.0048,5/6,Ens_L2_L1+L2+LS3,0.8062
+georgia,Lead-II,broad,9399,"NORM, MI, STTC, CD, HYP",0.6571,0.1562,6/6,Ens_L2_L1+L2+LS3,0.7717

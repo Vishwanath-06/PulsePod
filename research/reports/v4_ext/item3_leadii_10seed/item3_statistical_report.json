@@ -1,0 +1,17 @@
+{
+  "verdict": "PASS: LS3_SpikingS4D beats L3_MultiScaleSNN on Lead-II (paired 10-seed 95% t-CI excludes 0).",
+  "wins": 8,
+  "mean_delta": 0.00398,
+  "std_delta": 0.00417,
+  "t_stat": 3.018,
+  "p_t": 0.01452,
+  "t_ci95": [
+    0.001,
+    0.00696
+  ],
+  "p_pat_boot": 0.005,
+  "pat_boot_ci95": [
+    0.00107,
+    0.00704
+  ]
+}

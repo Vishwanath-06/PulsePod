@@ -1,0 +1,26 @@
+{
+  "arm": "DW_all3spk_l0",
+  "arch": "PTBXL_SpikingS4D_DW",
+  "spiking": true,
+  "stem_lif": true,
+  "num_steps": 4,
+  "fr_w": 0.0,
+  "seed": 42,
+  "best_epoch": 29,
+  "train_minutes": 11.64,
+  "params": 129277,
+  "fold9_macro_auroc": 0.9185,
+  "fold9_by_crop": {
+    "k2": 0.9161,
+    "k3": 0.9176,
+    "k7": 0.9185
+  },
+  "fold9_energy_k7_comp_mj": 0.0729,
+  "fold9_energy_k7_sram_mj": 0.1351,
+  "fold9_fr": {
+    "stem_lif": 0.1213,
+    "blocks.0.lif": 0.1437,
+    "blocks.1.lif": 0.1618,
+    "blocks.2.lif": 0.1829
+  }
+}

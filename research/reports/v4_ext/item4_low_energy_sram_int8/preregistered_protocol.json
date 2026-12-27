@@ -1,0 +1,29 @@
+{
+  "experiment": "Item4_LowEnergy_DWStem_T4_SRAM_INT8",
+  "seeds": [
+    42,
+    123,
+    777,
+    2024,
+    31337
+  ],
+  "recipe": {
+    "crop_len": 250,
+    "lr": 0.002,
+    "wd": 0.005,
+    "epochs": 35,
+    "patience": 8,
+    "warmup": 3,
+    "fp32": true
+  },
+  "rate_penalty": "fr_w * sum(relu(r_l - 0.07)^2) over spiking layers",
+  "energy_constants_45nm_horowitz2014": {
+    "fp32_mac_pj": 4.6,
+    "fp32_ac_pj": 0.9,
+    "sram_32bit_pj": 5.0,
+    "int8_mac_pj": 0.23,
+    "int8_ac_pj": 0.03,
+    "sram_8bit_pj": 1.25
+  },
+  "pass_mark": "Estimated compute energy <= 0.11 mJ/ECG with \u0394Macro-AUROC > -0.003 vs SpikingS4D_TTA7 (0.9277); report Compute-Only AND Compute+SRAM (all labeled 'estimated') plus INT8 PTQ retention."
+}

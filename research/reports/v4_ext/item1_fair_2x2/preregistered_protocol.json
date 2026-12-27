@@ -1,0 +1,66 @@
+{
+  "experiment": "Item1_Fair_2x2_SpikingS4D_vs_MultiScaleSNN",
+  "seeds": [
+    42,
+    123,
+    777,
+    2024,
+    31337
+  ],
+  "hp_grid_equal_trials": [
+    {
+      "hp_id": "T0_lr5e-4_wd1e-2",
+      "lr": 0.0005,
+      "wd": 0.01
+    },
+    {
+      "hp_id": "T1_lr1e-3_wd1e-2",
+      "lr": 0.001,
+      "wd": 0.01
+    },
+    {
+      "hp_id": "T2_lr2e-3_wd5e-3",
+      "lr": 0.002,
+      "wd": 0.005
+    }
+  ],
+  "arms": [
+    {
+      "arm": "SpikingS4D_10s",
+      "arch": "PTBXL_SpikingS4D",
+      "recipe": "full_10s",
+      "crop_len": null,
+      "est_min": 24.0
+    },
+    {
+      "arm": "SpikingS4D_TTA7",
+      "arch": "PTBXL_SpikingS4D",
+      "recipe": "crop_2p5s_tta7",
+      "crop_len": 250,
+      "est_min": 10.0
+    },
+    {
+      "arm": "MultiScaleSNN_10s",
+      "arch": "PTBXL_MultiScaleSNN",
+      "recipe": "full_10s",
+      "crop_len": null,
+      "est_min": 10.0
+    },
+    {
+      "arm": "MultiScaleSNN_TTA7",
+      "arch": "PTBXL_MultiScaleSNN",
+      "recipe": "crop_2p5s_tta7",
+      "crop_len": 250,
+      "est_min": 3.5
+    }
+  ],
+  "shared_training": {
+    "epochs": 35,
+    "patience": 8,
+    "batch_size": 128,
+    "warmup_epochs": 3,
+    "grad_clip": 1.0,
+    "fp32": true
+  },
+  "pass_mark": "Claim better architecture only if paired patient bootstrap 95% CI > 0 in BOTH recipes; otherwise scope claim to the winning recipe."
+}

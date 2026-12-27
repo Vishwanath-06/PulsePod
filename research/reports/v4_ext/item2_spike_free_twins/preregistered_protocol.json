@@ -1,0 +1,22 @@
+{
+  "experiment": "Item2_SpikeFree_ReLU_Twins_vs_Spiking_TTA7",
+  "locked_recipe": {
+    "recipe": "crop_2p5s_tta7",
+    "crop_len": 250,
+    "lr": 0.002,
+    "wd": 0.005,
+    "epochs": 35,
+    "patience": 8,
+    "warmup": 3,
+    "grad_clip": 1.0,
+    "fp32": true
+  },
+  "seeds": [
+    42,
+    123,
+    777,
+    2024,
+    31337
+  ],
+  "pass_mark": "Spiking is worthwhile if lower_95CI(AUROC_spiking - AUROC_ReLU) > -0.005 AND estimated energy is lower; also test raw/post-scaled ECE-15."
+}

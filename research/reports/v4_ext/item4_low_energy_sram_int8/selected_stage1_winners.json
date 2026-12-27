@@ -1,0 +1,13 @@
+{
+  "SpikingS4D_LowE": {
+    "trial_id": "DW_blk0cont_l0",
+    "stem_lif": 0,
+    "fr_w": 0.0,
+    "est_min": 6.5
+  },
+  "MultiScaleSNN_T4": {
+    "trial_id": "MS_T4_l0",
+    "fr_w": 0.0,
+    "est_min": 3.0
+  }
+}

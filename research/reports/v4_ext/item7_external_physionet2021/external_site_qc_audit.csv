@@ -1,0 +1,4 @@
+site,records,shorter_than_10s_excluded,shortest_s,duplicate_signals,with_flat_lead,with_missing_samples,header_checksum_failed,over_20mV
+chapman_shaoxing,10247,0,10.0,13,15,0,0,0
+ningbo,34905,0,10.0,74,1480,97,0,204
+georgia,10344,52,5.0,94,9,6,0,10

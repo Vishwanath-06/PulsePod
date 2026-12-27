@@ -1,0 +1,22 @@
+{
+  "SpikingS4D_10s": {
+    "hp_id": "T2_lr2e-3_wd5e-3",
+    "lr": 0.002,
+    "wd": 0.005
+  },
+  "SpikingS4D_TTA7": {
+    "hp_id": "T2_lr2e-3_wd5e-3",
+    "lr": 0.002,
+    "wd": 0.005
+  },
+  "MultiScaleSNN_10s": {
+    "hp_id": "T2_lr2e-3_wd5e-3",
+    "lr": 0.002,
+    "wd": 0.005
+  },
+  "MultiScaleSNN_TTA7": {
+    "hp_id": "T2_lr2e-3_wd5e-3",
+    "lr": 0.002,
+    "wd": 0.005
+  }
+}

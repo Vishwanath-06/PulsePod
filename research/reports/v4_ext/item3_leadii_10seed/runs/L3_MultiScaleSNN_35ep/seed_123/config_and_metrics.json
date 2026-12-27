@@ -1,0 +1,70 @@
+{
+  "arm": "L3_MultiScaleSNN_35ep",
+  "arch": "PTBXL_MultiScaleSNN",
+  "seed": 123,
+  "best_epoch": 34,
+  "train_minutes": 7.98,
+  "params": 170746,
+  "fold9_macro_auroc": 0.8562,
+  "fold10": {
+    "macro_auroc": 0.85,
+    "macro_auprc": 0.6711,
+    "macro_f1": 0.6276,
+    "per_class": {
+      "NORM": {
+        "AUROC": 0.901,
+        "AUPRC": 0.857,
+        "F1": 0.8064
+      },
+      "MI": {
+        "AUROC": 0.8203,
+        "AUPRC": 0.6514,
+        "F1": 0.5974
+      },
+      "STTC": {
+        "AUROC": 0.8781,
+        "AUPRC": 0.7039,
+        "F1": 0.6718
+      },
+      "CD": {
+        "AUROC": 0.8614,
+        "AUPRC": 0.751,
+        "F1": 0.6681
+      },
+      "HYP": {
+        "AUROC": 0.7888,
+        "AUPRC": 0.3923,
+        "F1": 0.3945
+      }
+    },
+    "fold9_thresholds": [
+      0.46,
+      0.32,
+      0.34,
+      0.44,
+      0.29
+    ],
+    "fold9_temperatures": [
+      1.177,
+      0.965,
+      1.024,
+      0.987,
+      0.961
+    ],
+    "ece15_pre": 0.0363,
+    "ece15_post": 0.0338,
+    "brier_post": 0.1156,
+    "mi_sens90sp": 0.5316
+  },
+  "energy_fold10": {
+    "est_ev_mj": 0.0247,
+    "est_cons_mj": 0.0247,
+    "emp_firing_rates": {
+      "lif1": 0.2444,
+      "lif2": 0.3642,
+      "lif3": 0.1965,
+      "lif4": 0.1506,
+      "lif_out": 0.1064
+    }
+  }
+}

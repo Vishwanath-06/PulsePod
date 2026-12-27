@@ -1,0 +1,75 @@
+{
+  "arm": "SpikingS4D_10s",
+  "arch": "PTBXL_SpikingS4D",
+  "crop_len": null,
+  "seed": 123,
+  "lr": 0.002,
+  "wd": 0.005,
+  "epochs": 35,
+  "patience": 8,
+  "warmup": 3,
+  "best_epoch": 23,
+  "train_minutes": 25.82,
+  "params": 221544,
+  "fold9_macro_auroc": 0.9254,
+  "fold10": {
+    "macro_auroc": 0.9236,
+    "macro_auprc": 0.8182,
+    "macro_f1": 0.7416,
+    "per_class": {
+      "NORM": {
+        "AUROC": 0.9458,
+        "AUPRC": 0.9277,
+        "F1": 0.8624
+      },
+      "MI": {
+        "AUROC": 0.915,
+        "AUPRC": 0.816,
+        "F1": 0.7224
+      },
+      "STTC": {
+        "AUROC": 0.932,
+        "AUPRC": 0.822,
+        "F1": 0.7564
+      },
+      "CD": {
+        "AUROC": 0.9213,
+        "AUPRC": 0.8443,
+        "F1": 0.7421
+      },
+      "HYP": {
+        "AUROC": 0.9039,
+        "AUPRC": 0.6808,
+        "F1": 0.6245
+      }
+    },
+    "fold9_thresholds": [
+      0.38,
+      0.56,
+      0.2,
+      0.64,
+      0.27
+    ],
+    "fold9_temperatures": [
+      1.264,
+      1.111,
+      1.254,
+      1.096,
+      1.121
+    ],
+    "ece15_pre": 0.0386,
+    "ece15_post": 0.0379,
+    "brier_post": 0.0866,
+    "mi_sens90sp": 0.7288
+  },
+  "energy_fold10": {
+    "est_ev_mj": 0.1444,
+    "est_cons_mj": 0.1719,
+    "stem_mj": 0.0958,
+    "emp_firing_rates": {
+      "blocks.0.lif": 0.1247,
+      "blocks.1.lif": 0.1519,
+      "blocks.2.lif": 0.2382
+    }
+  }
+}
