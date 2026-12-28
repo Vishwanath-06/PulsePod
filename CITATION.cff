@@ -1,16 +1,40 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+type: software
+message: >-
+  This repository is currently under active research (pre-publication). All
+  rights are reserved: do not use, copy, redistribute, train AI models on, or
+  build upon this software or its artifacts prior to official publication
+  without prior written permission from the author. If referencing this work
+  in academic discussion with permission, please cite it as below.
+title: >-
+  PulsePod: End-to-End Deep, State-Space, and Neuromorphic ECG Diagnostics
+  with Causal O(1) Streaming
+version: 4.1.0
+date-released: 2026-12-28
 authors:
-- family-names: "T"
-  given-names: "Vishwanath"
-title: "PulsePod: A Robust Framework for Real-Time ECG Arrhythmia Detection"
-version: 1.0.0
-date-released: 2025-11-05
+  - family-names: "Tangella"
+    given-names: "Vishwanath"
+    affiliation: "Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad"
+abstract: >-
+  Under active research (pre-publication; all rights reserved until official
+  publication). PulsePod is a leak-free cardiac ECG classification,
+  neuromorphic benchmarking, and causal O(1) edge-streaming framework spanning
+  MIT-BIH, PTB-XL, and three unseen PhysioNet Challenge 2021 cohorts
+  (N = 55,496), evaluating BiS4D, UniS4D, native-time Spiking-S4D, SRAM-aware
+  45 nm CMOS energy accounting, lossless INT8 PTQ, probability calibration,
+  and selective cardiologist triage.
+repository-code: "https://github.com/Vishwanath-06/PulsePod"
 url: "https://github.com/Vishwanath-06/PulsePod"
-institution: "Chaitanya Bharathi Institute of Technology"
+license-url: "https://github.com/Vishwanath-06/PulsePod/blob/main/LICENSE"
 keywords:
   - "ECG"
   - "Arrhythmia Detection"
   - "Spiking Neural Networks"
-  - "Deep Learning"
+  - "Spiking-S4D"
+  - "State-Space Models"
+  - "Neuromorphic Computing"
+  - "PTB-XL"
+  - "MIT-BIH"
+  - "PhysioNet 2021"
   - "Edge AI"
+  - "Under Research"

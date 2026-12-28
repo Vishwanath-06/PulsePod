@@ -1,21 +1,45 @@
-MIT License
+ALL RIGHTS RESERVED — PRE-PUBLICATION RESEARCH LICENSE
 
-Copyright (c) 2025 Vishwanath Tangella
+Copyright (c) 2025–2026 Vishwanath Tangella. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+STATUS: UNDER ACTIVE RESEARCH (PRE-PUBLICATION)
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This repository, including all source code, model architectures, trained
+weights, experimental protocols, notebooks, figures, documentation, and
+associated research artifacts (collectively, the "Work"), is currently under
+active academic research and manuscript preparation.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. NO LICENSE GRANTED UNTIL PUBLICATION
+   No permission or license—express, implied, or open-source (including MIT or
+   any other permissive clause)—is granted to use, execute, copy, clone for
+   reuse, modify, merge, publish, distribute, sublicense, benchmark against,
+   build derivative works from, or commercially exploit any part of the Work
+   prior to official peer-reviewed publication without the explicit prior
+   written consent of the copyright holder.
+
+2. PROHIBITION ON AI / LLM TRAINING AND INGESTION
+   Use of any part of this Work—directly or indirectly—for training,
+   fine-tuning, evaluating, indexing, scraping, or grounding artificial
+   intelligence, machine learning, or large language models (including, without
+   limitation, Claude, GPT, or any commercial or open-weights coding/AI
+   assistant) is strictly prohibited without prior written authorization.
+
+3. PERMITTED VIEWING ONLY
+   Where hosted on GitHub, viewing the repository is permitted solely for
+   peer review, academic evaluation, or inspection as required by GitHub's
+   Terms of Service. Such viewing does not grant any right to reuse or
+   reproduce the Work.
+
+4. POST-PUBLICATION LICENSING
+   Upon official publication of the accompanying research paper, the author
+   intends to specify updated academic/open-research licensing terms for
+   published artifacts. Until that notice is formally issued in this file,
+   all rights remain strictly reserved.
+
+5. NO CLINICAL USE & NO WARRANTY
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IT IS NOT A CERTIFIED MEDICAL DEVICE AND MUST NOT BE USED FOR
+   CLINICAL DIAGNOSIS OR PATIENT CARE.
+
+For permission or academic collaboration inquiries, contact:
+Vishwanath Tangella - https://github.com/Vishwanath-06 - vishwanathtangella@gmail.com
